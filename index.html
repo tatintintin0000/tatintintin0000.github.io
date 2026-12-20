@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Justhine Mae R. Orias — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating Pill Header -->
+  <header class="header-wrap">
+    <nav class="nav">
+      <a class="brand" href="#home">
+        <span class="monogram">J</span>
+        <span class="brand-text">JUSTHINE<span class="dot">.</span></span>
+      </a>
+
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+        </div>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme">Theme</button>
+        <a class="nav-cta" href="#contact">Contact ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero container reveal">
+      <div class="hero-left">
+        <p class="eyebrow"><span class="status-dot"></span> Student developer from the Philippines</p>
+        <h1>Justhine Mae<br />R. Orias</h1>
+        <p class="lead">
+          I build web application and make sure that clients are able to achieve what they want on their website.
+        </p>
+        <div class="actions">
+          <a class="btn-primary" href="#projects">My Projects</a>
+          <a class="btn-text" href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="portrait-frame">
+          <img src="assets/profile.jpeg" alt="Photo of Justhine Mae R. Orias" class="portrait-img" />
+        </div>
+        <div class="portrait-captions">
+          <span>Web development</span>
+          <span class="muted">Systems &amp; security</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section container reveal">
+      <div class="section-head">
+        <h2>About Me.</h2>
+        <p class="section-sub">Get to know who you're working with.</p>
+      </div>
+      <div class="divider"></div>
+
+      <div class="about-layout">
+        <div class="card about-card">
+          <h3>Technology is a great ally when used correctly and properly.</h3>
+          <p>
+            I'm an Information Technology student interested in creating clean, accessible, and practical web applications.
+            I enjoy exploring how websites work, learning new tools, and improving my skills through hands-on projects.
+          </p>
+          <p>
+            My interest in web development also encourages me to think beyond appearance and functionality—to consider
+            privacy, reliability, and the safety of the people who use the systems I build.
+          </p>
+        </div>
+
+        <aside class="about-side">
+          <article class="card info-card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <span class="mini-label">Based In</span>
+              <strong>Mati City, Philippines</strong>
+            </div>
+          </article>
+
+          <article class="card info-card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                <line x1="7" y1="9" x2="17" y2="9"></line>
+                <line x1="7" y1="13" x2="17" y2="13"></line>
+                <line x1="7" y1="17" x2="13" y2="17"></line>
+              </svg>
+            </div>
+            <div>
+              <span class="mini-label">Education</span>
+              <strong>BS in Information Technology</strong>
+              <span class="mini-sub">Davao Oriental State University</span>
+            </div>
+          </article>
+
+          <article class="card info-card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <circle cx="12" cy="12" r="5"></circle>
+                <circle cx="12" cy="12" r="1"></circle>
+              </svg>
+            </div>
+            <div>
+              <span class="mini-label">Current Goal</span>
+              <strong>Grow as a developer</strong>
+              <span class="mini-sub">One project at a time</span>
+            </div>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section container reveal">
+      <div class="section-head">
+        <h2>Skills &amp; toolkit.</h2>
+        <p class="section-sub">A growing set of tools I use to learn and build.</p>
+      </div>
+      <div class="divider"></div>
+
+      <div class="grid-3">
+        <article class="card skill-card">
+          <div class="skill-head">
+            <span class="skill-icon">&lt;/&gt;</span>
+            <div>
+              <h3>Development</h3>
+              <p>Languages &amp; web foundations</p>
+            </div>
+          </div>
+          <div class="pill-group">
+            <span class="pill">HTML5</span>
+            <span class="pill">CSS3</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">PHP</span>
+            <span class="pill">MySQL</span>
+          </div>
+        </article>
+
+        <article class="card skill-card">
+          <div class="skill-head">
+            <span class="skill-icon">&#9881;</span>
+            <div>
+              <h3>Tools &amp; Platforms</h3>
+              <p>My development workspace</p>
+            </div>
+          </div>
+          <div class="pill-group">
+            <span class="pill">VS Code</span>
+            <span class="pill">Git</span>
+            <span class="pill">GitHub</span>
+            <span class="pill">WampServer</span>
+            <span class="pill">Postman</span>
+          </div>
+        </article>
+
+        <article class="card skill-card">
+          <div class="skill-head">
+            <span class="skill-icon">&#9670;</span>
+            <div>
+              <h3>Technical Interests</h3>
+              <p>Areas I'm exploring</p>
+            </div>
+          </div>
+          <div class="pill-group">
+            <span class="pill">UI / UX Basics</span>
+            <span class="pill">Database Design</span>
+            <span class="pill">Web Security</span>
+            <span class="pill">Embedded Systems</span>
+            <span class="pill">System Development</span>
+          </div>
+        </article>
+      </div>
+      <p class="skills-note">
+        Skills shown represent my current learning areas and hands-on experience, and continue to grow with every project.
+      </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container reveal">
+      <div class="section-head">
+        <h2>Selected projects.</h2>
+        <p class="section-sub">Systems and concepts built through coursework and exploration.</p>
+      </div>
+      <div class="divider"></div>
+
+      <div class="projects-grid">
+        <!-- Project 01 -->
+        <article class="card proj-card">
+          <div class="proj-media">
+            <img src="assets/findit.png" alt="DOrSU FindIT campus lost and found system" />
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta">
+              <span class="proj-type">Web Application</span>
+              <span class="proj-num">01</span>
+            </div>
+            <h3>DOrSU FindIT</h3>
+            <p>
+              A campus lost-and-found management system designed to help students report, browse, and claim lost items.
+            </p>
+            <div class="proj-tags">
+              <span class="proj-tag">Laravel</span>
+              <span class="proj-tag">PHP</span>
+              <span class="proj-tag">MySQL</span>
+            </div>
+          </div>
+        </article>
+
+    
+        <!-- Project 03 (Full-width featured card) -->
+        <article class="card proj-card proj-featured">
+          <div class="proj-media">
+            <img src="assets/careconnect.png" alt="CareConnect healthcare management system" />
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta">
+              <span class="proj-type">Healthcare Management System</span>
+              <span class="proj-num">03</span>
+            </div>
+            <h3>CareConnect</h3>
+            <p>
+              A healthcare management system focused on connecting care and empowering health.
+            </p>
+            <div class="proj-tags">
+              <span class="proj-tag">Web System</span>
+              <span class="proj-tag">Database</span>
+              <span class="proj-tag">UI Design</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container reveal">
+      <div class="contact-layout">
+        <div class="contact-left">
+          <h2 class="contact-title">Want to work together?<br />Let's talk.</h2>
+          <p class="lead">
+            I'm always open to learning, sharing ideas, and connecting with people who enjoy building useful things with technology.
+          </p>
+        </div>
+
+        <div class="card contact-card">
+          <a class="contact-row" href="mailto:your.oriasjusthine@gmail.com">
+            <div>
+              <span class="mini-label">Email me</span>
+              <strong class="contact-email">oriasjusthine@gmail.com</strong>
+            </div>
+            <span class="arrow">↗</span>
+          </a>
+          <div class="contact-divider"></div>
+          <div class="contact-bottom">
+            <span class="mini-label">Elsewhere</span>
+            <div class="social-links">
+              <a href="https://github.com/tatintintin0000" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="#home">Top ↑</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <a class="brand small" href="#home">
+      <span class="monogram">J</span>
+      <span class="brand-text">JUSTHINE<span class="dot">.</span></span>
+    </a>
+    <span class="footer-mid">Designed &amp; built with curiosity.</span>
+    <span class="footer-right">&copy; <span id="year"></span> JUSTHINE MAE R. ORIAS</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
